@@ -1,0 +1,233 @@
+[
+  {
+    "id": "main-gate",
+    "name": "Main Gate / Entrance",
+    "category": "gate",
+    "department": null,
+    "lat": 12.7525,
+    "lng": 80.2033,
+    "floors": 1,
+    "accessible": true,
+    "description": "Primary entry/exit point of the campus, bordering OMR. Visitors and event guests enter here."
+  },
+  {
+    "id": "parking",
+    "name": "Visitor Parking",
+    "category": "parking",
+    "department": null,
+    "lat": 12.7523,
+    "lng": 80.2030,
+    "floors": 1,
+    "accessible": true,
+    "description": "Parking area near the main gate for visitors and event attendees. Plus Code: Q52X+P3R"
+  },
+  {
+    "id": "admin-block",
+    "name": "Admin Block (Main Building)",
+    "category": "admin",
+    "department": "Administration",
+    "lat": 12.7517,
+    "lng": 80.2033,
+    "floors": 3,
+    "accessible": true,
+    "description": "Administrative offices, principal's office, and main reception."
+  },
+  {
+    "id": "central-library",
+    "name": "Central Library (CS Block)",
+    "category": "library",
+    "department": null,
+    "lat": 12.7508,
+    "lng": 80.1978,
+    "floors": 2,
+    "accessible": true,
+    "description": "Main library with reading halls and digital resource center."
+  },
+  {
+    "id": "eee-block",
+    "name": "EEE Block",
+    "category": "academic",
+    "department": "Electrical and Electronics Engineering",
+    "lat": 12.7505,
+    "lng": 80.1993,
+    "floors": 4,
+    "accessible": true,
+    "description": "Department of Electrical and Electronics Engineering - classrooms, labs and faculty offices. Plus Code: P5XW+MG5"
+  },
+  {
+    "id": "cse-block",
+    "name": "CSE Block",
+    "category": "academic",
+    "department": "Computer Science and Engineering",
+    "lat": 12.7505,
+    "lng": 80.1983,
+    "floors": 4,
+    "accessible": true,
+    "description": "Department of Computer Science and Engineering. Housed within the CS Block area."
+  },
+  {
+    "id": "ece-block",
+    "name": "ECE Block",
+    "category": "academic",
+    "department": "Electronics and Communication Engineering",
+    "lat": 12.7504,
+    "lng": 80.1989,
+    "floors": 4,
+    "accessible": true,
+    "description": "Department of Electronics and Communication Engineering."
+  },
+  {
+    "id": "it-block",
+    "name": "IT Block",
+    "category": "academic",
+    "department": "Information Technology",
+    "lat": 12.7503,
+    "lng": 80.1985,
+    "floors": 3,
+    "accessible": true,
+    "description": "Department of Information Technology."
+  },
+  {
+    "id": "mech-block",
+    "name": "Mechanical Block",
+    "category": "academic",
+    "department": "Mechanical Engineering",
+    "lat": 12.7509,
+    "lng": 80.1973,
+    "floors": 3,
+    "accessible": false,
+    "description": "Department of Mechanical Engineering - includes workshop and labs."
+  },
+  {
+    "id": "civil-block",
+    "name": "Civil Block",
+    "category": "academic",
+    "department": "Civil Engineering",
+    "lat": 12.7507,
+    "lng": 80.1971,
+    "floors": 3,
+    "accessible": false,
+    "description": "Department of Civil Engineering."
+  },
+  {
+    "id": "biomed-block",
+    "name": "Biomedical / Chemical Block",
+    "category": "academic",
+    "department": "Biomedical and Chemical Engineering",
+    "lat": 12.7502,
+    "lng": 80.1995,
+    "floors": 3,
+    "accessible": true,
+    "description": "Departments of Biomedical Engineering and Chemical Engineering."
+  },
+  {
+    "id": "tcs-auditorium",
+    "name": "TCS Auditorium (Main)",
+    "category": "auditorium",
+    "department": null,
+    "lat": 12.7500,
+    "lng": 80.1980,
+    "floors": 1,
+    "accessible": true,
+    "description": "Large auditorium used for major fest events, conferences and cultural programs."
+  },
+  {
+    "id": "mini-hall-1",
+    "name": "Mini Hall 1 (Seminar Complex)",
+    "category": "auditorium",
+    "department": null,
+    "lat": 12.7501,
+    "lng": 80.1982,
+    "floors": 1,
+    "accessible": true,
+    "description": "Seminar hall used for expos, workshops and smaller fest events. Plus Code: Q52W+92F"
+  },
+  {
+    "id": "food-rishabhs",
+    "name": "Rishabh's Food Court",
+    "category": "dining",
+    "department": null,
+    "lat": 12.7505,
+    "lng": 80.1979,
+    "floors": 1,
+    "accessible": true,
+    "description": "Food court near the central academic zone. Plus Code: Q52W+G24"
+  },
+  {
+    "id": "food-snowcube",
+    "name": "Snow Cube",
+    "category": "dining",
+    "department": null,
+    "lat": 12.7506,
+    "lng": 80.1981,
+    "floors": 1,
+    "accessible": true,
+    "description": "Popular dessert and snacks spot near the central canteen area."
+  },
+  {
+    "id": "food-pr",
+    "name": "PR Food Court",
+    "category": "dining",
+    "department": null,
+    "lat": 12.7500,
+    "lng": 80.1985,
+    "floors": 1,
+    "accessible": true,
+    "description": "On Research Center Road. NOTE: may be permanently closed - verify before sending visitors here."
+  },
+  {
+    "id": "sports-complex",
+    "name": "Sports Complex & Ground",
+    "category": "sports",
+    "department": null,
+    "lat": 12.7522,
+    "lng": 80.1964,
+    "floors": 1,
+    "accessible": true,
+    "description": "Outdoor ground and indoor sports facilities, used for fest sports events. Plus Code: Q53V+3Q6"
+  },
+  {
+    "id": "boys-hostel",
+    "name": "Boys Hostel (Gents Hostel Mess)",
+    "category": "hostel",
+    "department": null,
+    "lat": 12.7497,
+    "lng": 80.2000,
+    "floors": 4,
+    "accessible": false,
+    "description": "Mess area near Hostel-3. Plus Code: P6X2+V36"
+  },
+  {
+    "id": "girls-hostel",
+    "name": "Girls Hostel (Ladies Hostel)",
+    "category": "hostel",
+    "department": null,
+    "lat": 12.7485,
+    "lng": 80.1900,
+    "floors": 4,
+    "accessible": false,
+    "description": "NOTE: coordinates look far from the rest of campus - please double-check this one."
+  },
+  {
+    "id": "medical-center",
+    "name": "Medical Center (Dispensary)",
+    "category": "medical",
+    "department": null,
+    "lat": 12.7515,
+    "lng": 80.2010,
+    "floors": 1,
+    "accessible": true,
+    "description": "On-campus first aid and medical facility. Plus Code: P5XX+J63"
+  },
+  {
+    "id": "clock-tower",
+    "name": "Clock Tower Park",
+    "category": "landmark",
+    "department": null,
+    "lat": 12.7512,
+    "lng": 80.1985,
+    "floors": 1,
+    "accessible": true,
+    "description": "Central landmark near the academic blocks - useful as a meeting point."
+  }
+]
